@@ -37,3 +37,16 @@ footer { padding-block: 1.25rem; font-size: .9rem; }
 @media (max-width: 760px) {
   .location, .more { grid-template-columns: minmax(0, 1fr); }
 }
+
+.brand-lead { margin: 1rem 0 2rem; }
+.brand-lead .actions a { font-weight: 700; }
+.brand-section { margin: 2rem 0; }
+.brand-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,290px),1fr)); gap: 1rem; }
+.brand-card { display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+.brand-card h3, .city-brand-group h3 { margin: 0 0 .45rem; font-size: 1.125rem; line-height: 1.25; }
+.brand-card .models { color: #435463; }
+.brand-actions { display: flex; flex-wrap: wrap; gap: .6rem 1rem; margin-top: auto; padding-top: .5rem; }
+.city-links { margin: 0 0 2.5rem; }
+.city-links > ul { padding-left: 1.25rem; }
+.city-brand-group { margin-top: .85rem; }
+.city-brand-group ul { padding: 0; display: flex; gap: .55rem 1.1rem; flex-wrap: wrap; list-style: none; margin: .4rem 0 .75rem; }
