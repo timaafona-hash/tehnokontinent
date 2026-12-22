@@ -1,0 +1,39 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #e8ebee; color: #131d27; font: 1rem/1.55 Arial, sans-serif; }
+a { color: #18384b; text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid #0a6e9a; outline-offset: 4px; }
+.wrap { width: min(91%, 1120px); margin-inline: auto; }
+header, footer { background: #101820; color: #f0f3f5; }
+.header-inner { min-height: 72px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; padding-block: .75rem; }
+header a { color: #fff; }
+.brand { font-weight: 900; text-decoration: none; }
+.brand::before { content: ""; display: inline-block; vertical-align: -.1em; margin-right: .55rem; width: 1.25rem; height: .85rem; background: repeating-linear-gradient(90deg, #ffc526 0 4px, transparent 4px 6px); transform: skew(-18deg); }
+.crumb { display: flex; flex-wrap: wrap; gap: .6rem; padding-block: 1rem; color: #435463; }
+.location, .more { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(1rem, 3vw, 2rem); align-items: start; }
+.location { margin-block: 1rem 2rem; }
+.more { margin-bottom: 3rem; }
+h1, h2 { margin: 0 0 .75rem; line-height: 1.12; }
+h1 { font-size: clamp(2rem, 4.5vw, 3.5rem); letter-spacing: -.035em; }
+h2 { font-size: clamp(1.25rem, 2.4vw, 1.65rem); }
+.intro { color: #344756; margin: 1rem 0 1.35rem; max-width: 52ch; }
+.actions, .phones { display: flex; flex-wrap: wrap; gap: .65rem .9rem; }
+.actions { margin-bottom: 1.25rem; }
+.button { display: inline-flex; min-height: 44px; align-items: center; padding: .6rem .9rem; border: 1px solid #9caab5; border-radius: 3px; text-decoration: none; font-weight: 700; }
+.button:hover { background: #dce5eb; }
+.button.primary { background: #ffc526; border-color: #ffc526; color: #101820; }
+.button.primary:hover { background: #ffda63; }
+.panel, figure { margin: 0; background: #fff; border: 1px solid #cbd4db; border-radius: 3px; }
+.panel { padding: clamp(1rem, 2.5vw, 1.5rem); }
+.panel p { margin: .4rem 0 .85rem; }
+dl { display: grid; grid-template-columns: 1fr auto; gap: .45rem .75rem; margin: 0; }
+dd { margin: 0; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+figure { overflow: hidden; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { padding: .85rem 1rem; color: #435463; }
+.phones { margin-bottom: 1rem; }
+.phones a { font-weight: 700; white-space: nowrap; }
+.other a { display: inline-block; margin-right: .85rem; padding-block: .25rem; }
+footer { padding-block: 1.25rem; font-size: .9rem; }
+@media (max-width: 760px) {
+  .location, .more { grid-template-columns: minmax(0, 1fr); }
+}
