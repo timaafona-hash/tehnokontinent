@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-JiaDhbPjV6GBpcHKgzLOhCfqDkTZYJf0cScXt6xPixA='; style-src 'sha256-lRjjxydWrrzPHONFj71wgbuUDy31puSEi98/HiOWCfg='; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-a75IZjbgPBSjZank3fsEHXyZ9imyrClec/fqDSu7UZk='; style-src 'sha256-lRjjxydWrrzPHONFj71wgbuUDy31puSEi98/HiOWCfg='; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <title>Подбор запчастей для грузовиков и спецтехники | Техноконтинент</title>
   <meta name="description" content="Запросите подбор стартера, генератора, турбины, поршневой группы или тормозного барабана. Самовывоз в Калуге, Туле и рядом с Обнинском.">
   <link rel="canonical" href="https://timaafona-hash.github.io/tehnokontinent/podbor.html">
@@ -166,6 +166,7 @@ footer { padding-block: 1.25rem; font-size: .9rem; }
 
 const form = document.querySelector('#parts-request');
 const params = new URLSearchParams(location.search);
+const selected = new URLSearchParams(location.hash.slice(1));
 
 function restoreSelection(field, value) {
   if ([...field.options].some(option => option.value === value)) field.value = value;
@@ -175,8 +176,8 @@ function selectedLabel(field) {
   return field.selectedOptions[0].textContent;
 }
 
-restoreSelection(form.elements.city, params.get('city'));
-restoreSelection(form.elements.brand, params.get('brand'));
+restoreSelection(form.elements.city, selected.get('city') ?? params.get('city'));
+restoreSelection(form.elements.brand, selected.get('brand') ?? params.get('brand'));
 
 form.addEventListener('submit', event => {
   event.preventDefault();
